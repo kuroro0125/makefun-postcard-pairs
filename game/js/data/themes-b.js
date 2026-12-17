@@ -1,0 +1,51 @@
+// themes-b.js — next six postcard destinations with palettes and kind pools.
+export const THEMES_B = [
+  {
+    id: 'night-market', name: 'Night Market', sub: 'Stalls glowing past midnight',
+    bg: 'night',
+    palette: { sky: '#23264d', sky2: '#3d3468', ground: '#6b4a3a', ground2: '#4f3528', accent: '#ff9a3a', ink: '#17142c' },
+    colors: ['#ffd21f', '#f6efe2', '#00c2d8', '#ff7a1a', '#ff4f9a', '#b8e986', '#8fd0ff', '#e83e2b', '#7b2ff7', '#ffb03a'],
+    kinds: ['lamp', 'flag', 'tent', 'teapot', 'cup', 'hat', 'guitar', 'cat', 'dog', 'balloon', 'star', 'moon', 'house', 'bench', 'key', 'pumpkin'],
+    mood: 'steam, spices, string lights',
+  },
+  {
+    id: 'beach-day', name: 'Beach Day', sub: 'Umbrellas on white sand',
+    bg: 'sea',
+    palette: { sky: '#7ec8e8', sky2: '#cdeef7', ground: '#ecd9a8', ground2: '#d9bf82', accent: '#e4572e', ink: '#27404d' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#c2189e', '#0f6b4f', '#e83e6b', '#7b2ff7', '#8a4b16'],
+    kinds: ['umbrella', 'boat', 'buoy', 'anchor', 'bird', 'fish', 'sun', 'cloud', 'kite', 'hat', 'dog', 'cat', 'balloon', 'flag', 'bench', 'lighthouse'],
+    mood: 'hot sand, cold lemonade',
+  },
+  {
+    id: 'pine-forest', name: 'Pine Forest', sub: 'Resin scent, soft moss',
+    bg: 'forest',
+    palette: { sky: '#9db8a4', sky2: '#cfdfc8', ground: '#4a6b3f', ground2: '#36522e', accent: '#c97b2e', ink: '#1f2d1c' },
+    colors: ['#ffd21f', '#f6efe2', '#1b1f2a', '#ff7a1a', '#00a0c8', '#c2189e', '#e83e2b', '#8fd0ff', '#b8e986', '#7b2ff7'],
+    kinds: ['pine', 'tree', 'mushroom', 'tent', 'bird', 'snail', 'lamp', 'cat', 'dog', 'flower', 'house', 'bicycle', 'hat', 'key', 'cloud', 'bench'],
+    mood: 'deep shade, woodpecker somewhere',
+  },
+  {
+    id: 'station-dusk', name: 'Station Dusk', sub: 'The last train home',
+    bg: 'city',
+    palette: { sky: '#e88a5a', sky2: '#f4c48a', ground: '#6b5a52', ground2: '#4f423c', accent: '#2e5a8a', ink: '#2c2422' },
+    colors: ['#1446a0', '#ffd21f', '#f6efe2', '#23272f', '#00a0c8', '#c2189e', '#b8e986', '#e83e6b', '#7b2ff7', '#0f6b4f'],
+    kinds: ['train', 'lamp', 'clock', 'bench', 'bicycle', 'hat', 'cat', 'dog', 'house', 'flag', 'book', 'key', 'bird', 'cloud', 'car', 'umbrella'],
+    mood: 'orange sky, platform announcements',
+  },
+  {
+    id: 'snow-village', name: 'Snow Village', sub: 'Chimneys in blue shadow',
+    bg: 'snow',
+    palette: { sky: '#a8c4de', sky2: '#dde9f2', ground: '#eef3f7', ground2: '#cfdde8', accent: '#b03a2e', ink: '#2a3644' },
+    colors: ['#1446a0', '#ffd21f', '#23272f', '#ff7a1a', '#c2189e', '#0f6b4f', '#e83e2b', '#7b2ff7', '#8a4b16', '#00a0c8'],
+    kinds: ['house', 'pine', 'snowman', 'lamp', 'dog', 'cat', 'train', 'bench', 'hat', 'star', 'moon', 'bird', 'tent', 'key', 'teapot', 'flag'],
+    mood: 'muffled steps, woodsmoke',
+  },
+  {
+    id: 'desert-oasis', name: 'Desert Oasis', sub: 'One green pool, endless sand',
+    bg: 'desert',
+    palette: { sky: '#f0b26b', sky2: '#f7dcb0', ground: '#e0b878', ground2: '#c99a54', accent: '#1f7a6b', ink: '#3d2c18' },
+    colors: ['#1446a0', '#fbf6ea', '#23272f', '#c2189e', '#0f6b4f', '#e83e2b', '#00a0c8', '#7b2ff7', '#8a4b16', '#b8e986'],
+    kinds: ['cactus', 'tent', 'sun', 'cloud', 'bird', 'cat', 'hat', 'key', 'lamp', 'car', 'flag', 'flower', 'snail', 'house', 'balloon', 'book'],
+    mood: 'heat shimmer, cool water',
+  },
+];
