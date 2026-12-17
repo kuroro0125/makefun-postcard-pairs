@@ -1,0 +1,56 @@
+/* HUD chips: found pips, timer, hearts, score, combo, hints and buttons. */
+.hud{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;justify-content:center;
+  margin:2px auto 16px;max-width:1280px;
+}
+.chip{
+  background:linear-gradient(180deg,#fffaf0,var(--paper));border:1.5px solid rgba(201,154,60,.65);
+  border-radius:12px;padding:7px 14px;box-shadow:0 6px 18px rgba(0,0,0,.30);
+  display:flex;flex-direction:column;justify-content:center;min-height:56px;
+}
+.chip .label{font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.chip .value{font-size:20px;font-weight:900;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.chip.stage-chip{min-width:190px}
+.chip.stage-chip .value{font-size:16px}
+.chip.stage-chip .sub{font-size:12px;color:var(--muted);font-style:italic}
+.pips{display:flex;gap:5px;align-items:center;margin-top:3px}
+.pip{width:15px;height:15px;border-radius:50%;border:2px solid var(--brass);background:transparent}
+.pip.filled{background:radial-gradient(circle at 35% 32%,#ffe9a8,var(--gold) 62%,#c98f1d);
+  box-shadow:0 0 8px rgba(242,193,78,.8)}
+.found-note{font-size:12px;font-weight:700;color:var(--teal)}
+.timer-chip{min-width:210px;flex:0 1 260px}
+.timer-row{display:flex;align-items:baseline;gap:8px}
+.timer-clock{display:inline-flex}
+.hud-icon{width:19px;height:19px;vertical-align:-4px}
+.btn-icon{display:inline-flex;line-height:0}
+.btn-icon .hud-icon{width:20px;height:20px}
+.timer-bar{height:10px;border-radius:99px;background:rgba(23,49,61,.16);overflow:hidden;margin-top:4px}
+.timer-fill{height:100%;width:100%;border-radius:99px;
+  background:linear-gradient(90deg,#2e9e7b,#7fc24a);transition:width .2s linear}
+.timer-fill.low{background:linear-gradient(90deg,var(--red),#e08a3c)}
+.hearts{display:flex;gap:2px;line-height:1.15;padding-top:2px}
+.hearts .drop-icon{width:18px;height:18px}
+.hearts .on{color:#2f6f9f;filter:drop-shadow(0 1px 0 rgba(0,0,0,.18))}
+.hearts .off{color:rgba(23,49,61,.18)}
+.score-chip .value{color:#8a5d10;font-size:26px}
+.combo-chip{min-width:104px}
+.combo-chip .value{color:#c2531f}
+.combo-decay{height:5px;border-radius:99px;background:rgba(23,49,61,.14);overflow:hidden;margin-top:4px}
+.combo-decay-fill{height:100%;background:linear-gradient(90deg,#e08a3c,var(--gold));width:0%}
+.hud-buttons{display:flex;gap:8px;align-items:stretch}
+.hud-btn{
+  border:1.5px solid rgba(201,154,60,.8);background:linear-gradient(180deg,#fffaf0,#f7e3b8);
+  color:var(--ink);border-radius:12px;padding:6px 14px;font-weight:900;font-size:14px;
+  box-shadow:0 6px 18px rgba(0,0,0,.30);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+}
+.hud-btn small{font-size:10px;font-weight:800;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.hud-btn:hover:not(:disabled){filter:brightness(1.05);transform:translateY(-1px)}
+.hud-btn:disabled{opacity:.45;cursor:not-allowed}
+.hud-btn.active{background:linear-gradient(180deg,#ffe9a8,var(--gold))}
+.hint-btn{background:linear-gradient(180deg,#ffe9a8,#f2c14e)}
+@media (max-width:720px){
+  .chip{min-height:48px;padding:5px 10px}
+  .chip .value{font-size:16px}
+  .score-chip .value{font-size:20px}
+  .timer-chip{min-width:150px}
+}
