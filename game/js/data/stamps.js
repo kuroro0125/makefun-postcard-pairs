@@ -1,0 +1,21 @@
+// stamps.js — the 18 collectible destination stamps for the album screen.
+export const STAMP_CATALOG = [
+  { themeId: 'dawn-park',        stampName: 'Dawn Over the Green',   denomination: '8¢' },
+  { themeId: 'harbor-noon',      stampName: 'Noon at the Harbor',    denomination: '10¢' },
+  { themeId: 'kitchen-morning',  stampName: 'The Morning Kettle',    denomination: '8¢' },
+  { themeId: 'festival-night',   stampName: 'Lantern Square',        denomination: '15¢' },
+  { themeId: 'classroom',        stampName: 'Chalk and Sunbeams',    denomination: '10¢' },
+  { themeId: 'rose-garden',      stampName: 'The Rose Arch',         denomination: '12¢' },
+  { themeId: 'night-market',     stampName: 'Market Past Midnight',  denomination: '15¢' },
+  { themeId: 'beach-day',        stampName: 'Umbrellas on Sand',     denomination: '10¢' },
+  { themeId: 'pine-forest',      stampName: 'Deep Pine Shade',       denomination: '12¢' },
+  { themeId: 'station-dusk',     stampName: 'The Last Train',        denomination: '18¢' },
+  { themeId: 'snow-village',     stampName: 'Blue Shadow Village',   denomination: '15¢' },
+  { themeId: 'desert-oasis',     stampName: 'One Green Pool',        denomination: '20¢' },
+  { themeId: 'rainy-city',       stampName: 'Neon in the Puddles',   denomination: '18¢' },
+  { themeId: 'autumn-hill',      stampName: 'Maples on the Hill',    denomination: '12¢' },
+  { themeId: 'star-observatory', stampName: 'Dome Above Clouds',     denomination: '25¢' },
+  { themeId: 'spring-fair',      stampName: 'Blossom Fair',          denomination: '12¢' },
+  { themeId: 'lighthouse-point', stampName: 'The Turning Beam',      denomination: '20¢' },
+  { themeId: 'windmill-field',   stampName: 'Sails Over Tulips',     denomination: '15¢' },
+];
