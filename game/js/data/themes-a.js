@@ -1,0 +1,51 @@
+// themes-a.js — first six postcard destinations with palettes and kind pools.
+export const THEMES_A = [
+  {
+    id: 'dawn-park', name: 'Dawn Park', sub: 'First light over the green',
+    bg: 'hills',
+    palette: { sky: '#f2b879', sky2: '#f7dcb2', ground: '#7fae5a', ground2: '#5d8a42', accent: '#c94f2e', ink: '#2e2a24' },
+    colors: ['#1d3fae', '#ffd21f', '#f6efe2', '#23272f', '#ff7a1a', '#00a0c8', '#c2189e', '#8a4b16', '#b8e986', '#7b2ff7'],
+    kinds: ['tree', 'pine', 'bench', 'lamp', 'bicycle', 'dog', 'cat', 'bird', 'kite', 'flower', 'sun', 'cloud', 'snail', 'mushroom', 'balloon', 'hat'],
+    mood: 'sleepy gold, dew on the benches',
+  },
+  {
+    id: 'harbor-noon', name: 'Harbor Noon', sub: 'Gulls, ropes and bright water',
+    bg: 'harbor',
+    palette: { sky: '#8fcbe8', sky2: '#d7eef7', ground: '#2e7fa8', ground2: '#1f6285', accent: '#d8432b', ink: '#17303e' },
+    colors: ['#ffd21f', '#f6efe2', '#1b1f2a', '#ff7a1a', '#c2189e', '#7b2ff7', '#0f6b4f', '#b8e986', '#8a4b16', '#e83e6b'],
+    kinds: ['boat', 'buoy', 'anchor', 'lighthouse', 'bird', 'fish', 'flag', 'lamp', 'bench', 'cat', 'sun', 'cloud', 'kite', 'hat', 'bicycle', 'house'],
+    mood: 'salt air and noon glare',
+  },
+  {
+    id: 'kitchen-morning', name: 'Kitchen Morning', sub: 'Tea steam and toast light',
+    bg: 'room',
+    palette: { sky: '#e8c9a0', sky2: '#f4e3c8', ground: '#a9704a', ground2: '#8a5736', accent: '#b03a2e', ink: '#3a2a1e' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#00a0c8', '#c2189e', '#0f6b4f', '#b8e986', '#7b2ff7'],
+    kinds: ['teapot', 'cup', 'book', 'clock', 'cat', 'flower', 'hat', 'key', 'lamp', 'bench', 'guitar', 'snail', 'mushroom', 'pumpkin', 'dog', 'umbrella'],
+    mood: 'warm kettle, slow first hour',
+  },
+  {
+    id: 'festival-night', name: 'Festival Night', sub: 'Lanterns over the square',
+    bg: 'festival',
+    palette: { sky: '#2b2a5e', sky2: '#4a3a7a', ground: '#5e4632', ground2: '#463322', accent: '#ffb03a', ink: '#1c1830' },
+    colors: ['#ffd21f', '#f6efe2', '#00c2d8', '#ff7a1a', '#ff4f9a', '#b8e986', '#7b2ff7', '#e83e2b', '#8fd0ff', '#ffb03a'],
+    kinds: ['lamp', 'flag', 'balloon', 'guitar', 'hat', 'tent', 'house', 'star', 'moon', 'cat', 'dog', 'flower', 'cup', 'teapot', 'kite', 'bench'],
+    mood: 'paper lanterns, drums somewhere',
+  },
+  {
+    id: 'classroom', name: 'Classroom', sub: 'Chalk dust and window sun',
+    bg: 'room',
+    palette: { sky: '#b9cdb4', sky2: '#dce8d4', ground: '#9a7a52', ground2: '#7a5f3e', accent: '#2e6b8a', ink: '#2c3128' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#c2189e', '#00a0c8', '#8a4b16', '#b8e986', '#e83e2b'],
+    kinds: ['book', 'clock', 'lamp', 'bench', 'bicycle', 'hat', 'key', 'guitar', 'cat', 'flower', 'balloon', 'flag', 'cup', 'snail', 'house', 'bird'],
+    mood: 'afternoon lessons, dust in sunbeams',
+  },
+  {
+    id: 'rose-garden', name: 'Rose Garden', sub: 'Hedges, arches and bees',
+    bg: 'garden',
+    palette: { sky: '#a8d4e8', sky2: '#e2f0e4', ground: '#6da353', ground2: '#4f7f3a', accent: '#c2185b', ink: '#26331f' },
+    colors: ['#1d3fae', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#00a0c8', '#c2189e', '#e83e6b', '#7b2ff7', '#8a4b16'],
+    kinds: ['flower', 'tree', 'bench', 'lamp', 'snail', 'bird', 'cat', 'mushroom', 'umbrella', 'hat', 'bicycle', 'kite', 'sun', 'cloud', 'teapot', 'dog'],
+    mood: 'roses after rain, quiet paths',
+  },
+];
