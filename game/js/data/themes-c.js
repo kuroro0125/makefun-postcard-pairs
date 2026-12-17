@@ -1,0 +1,51 @@
+// themes-c.js — final six postcard destinations with palettes and kind pools.
+export const THEMES_C = [
+  {
+    id: 'rainy-city', name: 'Rainy City', sub: 'Neon on wet pavement',
+    bg: 'city',
+    palette: { sky: '#6b7f96', sky2: '#9db2c4', ground: '#4c5a68', ground2: '#38444f', accent: '#e8b13a', ink: '#1e2832' },
+    colors: ['#ffd21f', '#f6efe2', '#1b1f2a', '#ff7a1a', '#00c2d8', '#ff4f9a', '#b8e986', '#e83e2b', '#8fd0ff', '#7b2ff7'],
+    kinds: ['umbrella', 'car', 'lamp', 'house', 'bicycle', 'cat', 'dog', 'hat', 'bench', 'clock', 'flag', 'book', 'train', 'bird', 'cloud', 'key'],
+    mood: 'puddles holding the streetlights',
+  },
+  {
+    id: 'autumn-hill', name: 'Autumn Hill', sub: 'Maples above the valley',
+    bg: 'hills',
+    palette: { sky: '#c4d4e0', sky2: '#ecdfc8', ground: '#a8642e', ground2: '#7f4a20', accent: '#7a2e3a', ink: '#33241a' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#00a0c8', '#c2189e', '#0f6b4f', '#e83e6b', '#7b2ff7', '#b8e986'],
+    kinds: ['tree', 'pine', 'house', 'bench', 'bicycle', 'dog', 'cat', 'mushroom', 'pumpkin', 'kite', 'bird', 'cloud', 'lamp', 'hat', 'snail', 'flag'],
+    mood: 'crisp air, leaves underfoot',
+  },
+  {
+    id: 'star-observatory', name: 'Star Observatory', sub: 'A dome above the clouds',
+    bg: 'mountain',
+    palette: { sky: '#1e2450', sky2: '#3a4478', ground: '#4a5570', ground2: '#333d54', accent: '#ffd21f', ink: '#12162e' },
+    colors: ['#ffd21f', '#f6efe2', '#00c2d8', '#ff7a1a', '#ff4f9a', '#b8e986', '#8fd0ff', '#e83e2b', '#c9a0ff', '#ffb03a'],
+    kinds: ['star', 'moon', 'castle', 'house', 'lamp', 'pine', 'cat', 'book', 'key', 'clock', 'tent', 'bird', 'flag', 'hat', 'teapot', 'bench'],
+    mood: 'thin air, the whole sky awake',
+  },
+  {
+    id: 'spring-fair', name: 'Spring Fair', sub: 'Bunting and first blossoms',
+    bg: 'festival',
+    palette: { sky: '#9fd0e8', sky2: '#e4f0e0', ground: '#8ab86a', ground2: '#67914c', accent: '#d84f7a', ink: '#2c3a26' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#00a0c8', '#c2189e', '#e83e6b', '#7b2ff7', '#8a4b16'],
+    kinds: ['balloon', 'kite', 'flag', 'tent', 'bicycle', 'guitar', 'hat', 'flower', 'tree', 'dog', 'cat', 'cup', 'bench', 'bird', 'sun', 'cloud'],
+    mood: 'blossom petals in the lemonade',
+  },
+  {
+    id: 'lighthouse-point', name: 'Lighthouse Point', sub: 'The beam sweeps the rocks',
+    bg: 'sea',
+    palette: { sky: '#5a7fa8', sky2: '#b8cfe0', ground: '#3a6b8a', ground2: '#2a526e', accent: '#e8e2d4', ink: '#1e2e3c' },
+    colors: ['#ffd21f', '#fbf6ea', '#1b1f2a', '#ff7a1a', '#c2189e', '#b8e986', '#e83e2b', '#8fd0ff', '#7b2ff7', '#0f6b4f'],
+    kinds: ['lighthouse', 'boat', 'buoy', 'anchor', 'bird', 'fish', 'house', 'lamp', 'flag', 'cat', 'star', 'moon', 'cloud', 'hat', 'bench', 'key'],
+    mood: 'gulls crying, beam turning',
+  },
+  {
+    id: 'windmill-field', name: 'Windmill Field', sub: 'Sails turning over tulips',
+    bg: 'hills',
+    palette: { sky: '#8fc4e0', sky2: '#d8ecd8', ground: '#7ab05e', ground2: '#5a8a44', accent: '#c94f2e', ink: '#26331f' },
+    colors: ['#1446a0', '#ffd21f', '#fbf6ea', '#23272f', '#ff7a1a', '#00a0c8', '#c2189e', '#e83e6b', '#7b2ff7', '#8a4b16'],
+    kinds: ['windmill', 'flower', 'house', 'bicycle', 'tree', 'dog', 'cat', 'bird', 'kite', 'sun', 'cloud', 'bench', 'lamp', 'hat', 'snail', 'flag'],
+    mood: 'slow sails, tulip rows',
+  },
+];
